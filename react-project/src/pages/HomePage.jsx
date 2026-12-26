@@ -7,9 +7,9 @@ export function HomePage() {
       <div className="left-section">
         <a href="index.html" className="header-link">
           <img className="logo"
-            src="/imagess/logo-white.png" />
+            src="/images/logo-white.png" />
           <img className="mobile-logo"
-            src="/imagess/mobile-logo-white.png" />
+            src="/images/mobile-logo-white.png" />
         </a>
       </div>
 
